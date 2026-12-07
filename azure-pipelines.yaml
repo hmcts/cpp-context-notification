@@ -6,6 +6,7 @@ trigger:
     include:
       - main
       - 'team/*'
+      - 'PEG-3740'
     exclude:
       - 'dev/release-*'
   paths:
