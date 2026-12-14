@@ -184,6 +184,8 @@ subscriptions_descriptor:
           schema_uri: http://justice.gov.uk/json/schemas/domains/notification/notification.schema-for-all.json
         - name: public.hearing.prosecution-counsel-change-ignored
           schema_uri: http://justice.gov.uk/json/schemas/domains/notification/notification.schema-for-all.json
+        - name: public.hearing.counsel-check-in-recorded
+          schema_uri: http://justice.gov.uk/json/schemas/domains/notification/notification.schema-for-all.json
         - name: public.usersgroups.permission-changed
           schema_uri: http://justice.gov.uk/json/schemas/domains/notification/notification.schema-for-all.json
         - name: public.hearing.result-amendments-validation-failed
